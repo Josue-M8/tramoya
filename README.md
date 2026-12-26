@@ -4,6 +4,26 @@ Página web oscura para coordinar una obra de teatro desde la preparación hasta
 usuarios por rol, lados del escenario, escenas con guion, utilería, encargados, tareas y micrófonos,
 con **sincronización en tiempo real** entre todos los celulares, tablets y computadoras conectados.
 
+## Capturas
+
+Con datos de ejemplo.
+
+**En vivo:** la escena actual y lo que hay que preparar para la siguiente.
+
+![Modo en vivo](docs/img/en-vivo.png)
+
+**Inicio**
+
+![Pantalla de inicio](docs/img/inicio.png)
+
+**Micrófonos**
+
+![Asignación de micrófonos por escena](docs/img/microfonos.png)
+
+**En el celular**
+
+<img src="docs/img/movil.png" alt="Modo en vivo en el celular" width="300">
+
 ## Cómo usarla
 
 Requisitos: **Node.js 22.13 o superior** (probado con Node 24).
