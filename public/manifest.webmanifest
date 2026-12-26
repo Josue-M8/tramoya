@@ -1,0 +1,9 @@
+{
+  "name": "Tramoya · Coordinación teatral",
+  "short_name": "Tramoya",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F1524",
+  "theme_color": "#0F1524",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
